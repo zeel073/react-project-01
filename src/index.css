@@ -1,0 +1,117 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  box-sizing: border-box;
+  font-size: 1.6rem;
+  background-color: #f0f0f0;
+  font-family: "Roboto", sans-serif;
+}
+
+.body{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.parent{
+  margin: 50px 40px;
+  padding: 3rem;
+  background-color: #fff;
+  width: 40rem;
+  border-radius: 40px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top img{
+  width: 80px;
+  height: 80px;          /* Set an equal height to ensure a perfect circle */
+  border-radius: 50%;     /* Rounds the corners into a circle */
+  border: 1px solid #dadada; /* Adds a solid border with a specified width and color */
+  padding: 6px;
+  /* object-fit: cover;   */
+}
+
+.top button{
+  height: 35px;
+  width: 80px;
+  background-color: white;
+  color: #676767;
+  border: 1px solid #4a4a4a;
+  border-radius: 10px;
+}
+
+.center{
+  padding: 20px 0px 150px 0px;
+  border-bottom: 1px solid #b3b3b3;
+}
+
+.amazon_name{
+  display: flex;
+  align-items: end;
+  gap: 10px;
+}
+
+.amazon_name p{
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.amazon_name span{
+  color: #4f4f4f;
+  font-size: smaller;
+}
+
+.center h2{
+  padding-top: 6px;
+}
+
+.blocks{
+  display: flex;
+  gap: 8px;
+  padding-top: 5px;
+}
+
+.blocks p{
+  font-size: 15px;
+  background-color: #e5dddd;
+  min-width: 90px;
+  padding: 3px 10px;
+  display: flex;
+  justify-content: center;
+  border-radius: 7px;
+}
+
+.bottom {
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.pay span{
+  color: #4f4f4f;
+  font-size: smaller;
+}
+
+.bottom button{
+  height: 30px;
+  width: 110px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 7px;
+}
